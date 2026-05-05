@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="reviewQuicksort/reviewQuicksort.vcxproj" Id="5c1d5a34-e0ce-4e84-ab15-186cdea206f5" />
+</Solution>

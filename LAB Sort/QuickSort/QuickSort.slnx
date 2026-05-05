@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="QuickSort/QuickSort.vcxproj" Id="449de443-215c-4141-b3ac-40b3b34a0763" />
+</Solution>

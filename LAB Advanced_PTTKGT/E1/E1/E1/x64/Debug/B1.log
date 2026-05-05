@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(548,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (B1.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  B5.cpp
+  B1.vcxproj -> C:\Users\Admin\Documents\Data_Structure_and_Algorithms\DSA(advanced)_PTTKGT\E1\B1\x64\Debug\E1.exe
+  'pwsh.exe' is not recognized as an internal or external command,
+  operable program or batch file.

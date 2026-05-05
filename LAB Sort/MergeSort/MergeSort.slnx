@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MergeSort/MergeSort.vcxproj" Id="285d29a3-c605-4809-aaf6-c8159bf957c8" />
+</Solution>
